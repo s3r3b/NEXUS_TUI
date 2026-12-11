@@ -148,7 +148,7 @@ NEXUS can run without Docker Engine. The Docker panel will report its connection
 
 ```bash
 git clone <YOUR_REPOSITORY_URL>
-cd DIRAC_VOID
+cd NEXUS_TUI
 ```
 
 Replace `<YOUR_REPOSITORY_URL>` with the actual repository URL.
